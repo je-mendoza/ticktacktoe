@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  max-width: 320px;
+  width: 70vw;
+
+}
+
+.box {
+  background-color: skyblue;
+  width: clamp(30px, 20vw, 100px);
+  height: clamp(30px, 20vw, 100px);
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1/1;
+}
+
